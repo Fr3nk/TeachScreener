@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>teachScreener Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the teachScreener Chrome extension.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #f97316;
+      --accent-dark: #ea580c;
+      --max: 860px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 44px 0 34px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .mark {
+      width: 34px;
+      height: 34px;
+      border: 3px solid var(--accent);
+      border-radius: 9px;
+      background: #fff;
+      position: relative;
+    }
+
+    .mark::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 9px;
+      width: 15px;
+      height: 10px;
+      border: 2px solid #6b7280;
+      border-radius: 3px;
+      background: #f8fafc;
+    }
+
+    .mark::after {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 23px;
+      width: 10px;
+      height: 2px;
+      border-radius: 99px;
+      background: var(--accent);
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .updated {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    main {
+      padding: 28px 0 56px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: clamp(22px, 4vw, 38px);
+    }
+
+    h2 {
+      margin: 32px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h2:first-child { margin-top: 0; }
+
+    p { margin: 0 0 14px; }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li { margin: 6px 0; }
+
+    strong { font-weight: 700; }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .note {
+      margin-top: 26px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: #fff7ed;
+      color: #7c2d12;
+    }
+
+    footer {
+      padding: 24px 0 38px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <span>teachScreener</span>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: May 4, 2026</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h2>Overview</h2>
+      <p>
+        teachScreener is a local-first Chrome extension for creating teaching and support
+        documents from screenshots. The extension is designed to work without accounts,
+        advertising, analytics or a developer-operated backend.
+      </p>
+      <p>
+        This Privacy Policy explains what data teachScreener handles, where that data is
+        stored and how it is used.
+      </p>
+
+      <h2>Single Purpose</h2>
+      <p>
+        teachScreener lets users capture visible browser tabs, annotate screenshots,
+        create local teaching documents and export those documents as HTML, Markdown,
+        JSON backup files or PDF through the browser print dialog.
+      </p>
+
+      <h2>Data The Extension May Handle</h2>
+      <p>teachScreener may handle the following data only when needed for its features:</p>
+      <ul>
+        <li>Screenshots captured by the user.</li>
+        <li>Page titles and URLs associated with captured screenshots.</li>
+        <li>User-entered document titles, subtitles, header text and footer text.</li>
+        <li>User-entered or dictated explanatory notes.</li>
+        <li>User-created annotations, text boxes, crop data and layout metadata.</li>
+        <li>User-selected header logo images.</li>
+        <li>Local document settings such as portrait or landscape layout.</li>
+      </ul>
+
+      <h2>Local Storage</h2>
+      <p>
+        teachScreener stores saved documents and reusable branding settings locally in the
+        user's Chrome profile using Chrome extension storage.
+      </p>
+      <ul>
+        <li><strong>chrome.storage.local</strong> stores saved documents and branding.</li>
+        <li><strong>chrome.storage.session</strong> temporarily stores a pending capture while opening the editor.</li>
+      </ul>
+      <p>
+        Temporary capture data is removed after the editor loads it. Saved documents remain
+        stored until the user deletes them, clears extension storage or uninstalls the extension.
+      </p>
+
+      <h2>No Sale Or Sharing Of User Data</h2>
+      <p>
+        teachScreener does not sell, rent or share user data with advertisers, analytics
+        providers, data brokers or other third parties.
+      </p>
+      <p>
+        teachScreener does not transmit screenshots, notes, logos, URLs or browsing data to
+        a developer-operated server.
+      </p>
+
+      <h2>No Tracking Or Analytics</h2>
+      <p>
+        teachScreener does not include analytics, behavioral tracking, advertising SDKs or
+        remote tracking pixels.
+      </p>
+
+      <h2>Exports</h2>
+      <p>
+        Users may export documents as HTML, Markdown, JSON backup files or PDF. Exports are
+        created only after user action and are handled by the user's browser and local file
+        system.
+      </p>
+
+      <h2>Speech Recognition</h2>
+      <p>
+        teachScreener may use the browser-provided Web Speech API when the user clicks the
+        Dictate button. Dictation is optional.
+      </p>
+      <p>
+        The extension does not operate a speech recognition server and does not send audio
+        or dictated text to a developer-operated server. Browser-provided speech recognition
+        may be subject to the browser vendor's own processing and policies.
+      </p>
+
+      <h2>Chrome Permissions</h2>
+      <ul>
+        <li><strong>activeTab:</strong> used only after the user clicks Capture or Add capture, so the extension can capture the currently visible tab.</li>
+        <li><strong>storage:</strong> used to save documents and branding locally in Chrome extension storage.</li>
+        <li><strong>unlimitedStorage:</strong> used because screenshot-based documents can exceed the default extension storage quota.</li>
+      </ul>
+
+      <h2>User Control</h2>
+      <p>
+        Users can delete saved documents from the extension popup. Users can also remove
+        locally stored extension data by uninstalling the extension or clearing the
+        extension's storage data in Chrome.
+      </p>
+
+      <h2>Limited Use</h2>
+      <p>
+        The use of information received from Chrome APIs will adhere to the Chrome Web
+        Store User Data Policy, including the Limited Use requirements.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, contact the developer using the support contact listed on
+        the Chrome Web Store listing for teachScreener.
+      </p>
+
+      <p class="note">
+        This policy applies to the teachScreener Chrome extension version 1.0.0.
+      </p>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <span>&copy; 2026 teachScreener. All rights reserved.</span>
+  </footer>
+</body>
+</html>
